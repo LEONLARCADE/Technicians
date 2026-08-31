@@ -1,0 +1,24 @@
+# Technicians
+
+A project for managing technician-related services.
+
+## Features
+
+- Technician management
+- User management
+- Service management
+- Easy-to-use interface
+
+## Technologies Used
+
+- Python
+- HTML
+- CSS
+- JavaScript
+
+## Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/LEONLARCADE/Technicians.git
