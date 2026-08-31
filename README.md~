@@ -1,10 +1,10 @@
-# 🔧 Technicians
+# Technicians
 
 A technician service management application designed to simplify the management of technicians, users, and service-related activities through a centralized platform.
 
 ---
 
-## 📌 Overview
+##  Overview
 
 **Technicians** is a software project developed to provide a structured platform for managing technician-related services.
 
@@ -12,31 +12,31 @@ The application aims to make it easier to organize technician information, manag
 
 ---
 
-## ✨ Features
+##  Features
 
-- 👨‍🔧 **Technician Management**
+*Technician Management*
   - Add and manage technician information
   - Maintain technician details
   - Organize technician-related data
 
-- 👤 **User Management**
+ *User Management*
   - Manage user information
   - Support user-related operations
   - Provide a centralized user management system
 
-- 🛠️ **Service Management**
+*Service Management*
   - Manage available services
   - Organize service-related information
   - Connect services with technician activities
 
-- 🖥️ **User-Friendly Interface**
+*User-Friendly Interface*
   - Simple and easy-to-use interface
   - Organized navigation
   - Designed for efficient interaction
 
----
 
-## 🛠️ Technologies Used
+
+ Technologies Used
 
 The project uses the following technologies:
 
@@ -50,7 +50,7 @@ The project uses the following technologies:
 
 ---
 
-## 📂 Project Structure
+Project Structure
 
 ```text
 Technicians/
